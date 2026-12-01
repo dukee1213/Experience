@@ -28,9 +28,9 @@ Investigates decentralized intervention policies in a continuous 2D spatial tran
 ---
 
 ### Reinforcement Learning for Antibiotic Stewardship in a Simulated Hospital Ward with Coupled Within-Host and Transmission Dynamics
-*Manuscript status: Submitted to Computers in Biology and Medicine*
+*Manuscript status: Submitted to Computer Methods and Programs in Biomedicine*
 
-[Selected Experimental Results](fig/amr.jpg) · [Manuscript (PDF)](https://www.dropbox.com/scl/fi/4yuqdnfje21tq6ebonbtt/Reinforcement-Learning-for-Antibiotic-Stewardship-in-a-Simulated-Hospital-Ward-with-Coupled-Within-Host-and-Transmission-Dynamics.pdf?rlkey=te96tyf1gv953orn97nho05cg&st=fxfylate&dl=0) · arXiv preprint link: coming soon
+[Code Repository](https://github.com/dukee1213/amr) · [Selected Experimental Results](fig/amr.jpg) · [arXiv preprint](http://arxiv.org/abs/2611.38426)
 
 Examines multi-scale decision-making in hospital wards by coupling within-host bacterial competition differential equations with 2D spatial transmission to optimize dynamic drug prescribing under delayed resistance emergence. Deploys PPO with a multi-objective reward to derive treatment policies that balance immediate infection cure against long-term ecological resistance.
 
@@ -100,8 +100,8 @@ Developed in collaboration with a precision coin manufacturer in New Taipei City
 
 - Lee, Hsuan-Wei, **Liu, Te-Chun**.  
   *Reinforcement Learning for Antibiotic Stewardship in a Simulated Hospital Ward with Coupled Within-Host and Transmission Dynamics*  
-  *Manuscript status: Submitted to Computers in Biology and Medicine*
-  [Selected Experimental Results](fig/amr.jpg) · [Manuscript (PDF)](https://www.dropbox.com/scl/fi/4yuqdnfje21tq6ebonbtt/Reinforcement-Learning-for-Antibiotic-Stewardship-in-a-Simulated-Hospital-Ward-with-Coupled-Within-Host-and-Transmission-Dynamics.pdf?rlkey=te96tyf1gv953orn97nho05cg&st=fxfylate&dl=0) · arXiv preprint link: coming soon
+  *Manuscript status: Submitted to Computer Methods and Programs in Biomedicine*
+  [Selected Experimental Results](fig/amr.jpg) · [arXiv preprint](http://arxiv.org/abs/2611.38426) · [Code Repository](https://github.com/dukee1213/amr)
 
 ---
 
